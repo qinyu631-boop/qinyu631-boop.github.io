@@ -10,7 +10,7 @@ author_profile: true
 ### Host Country Language and School Integration of Immigrant Students
 
 *With Michael Vlassopoulos and Jackline Wahba*  
-**R&R — Journal of Population Economics**
+**Forthcoming — Journal of Population Economics**
 
 This paper studies how host-country language proficiency shapes immigrant students’ school integration. Stronger language skills improve social inclusion and reduce exposure to bullying, highlighting the importance of language support for immigrant children’s wellbeing and participation at school.
 
